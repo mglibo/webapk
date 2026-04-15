@@ -1,78 +1,45 @@
-<!-- CSS -->
+<!DOCTYPE html>
+<html>
+	<head>
+		<!-- CSS -->
 		<link rel="stylesheet" type="text/css" href="stil.css">
+		<link rel="stylesheet" type="text/css" href="nav.css">
 		<!--End CSS -->
 		<!-- meta elements -->
-		<meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
         <meta name="description" content="gaming blog">
         <meta name="keywords" content="gaming, blog, Hrvatska,...">
 
 		<title>Gallery</title>
 	</head>
-		<style>
+	<style>
 body {
   background-image: url("img/background.jpg");
   background-color: #cccccc;
   background-size: 3000px 1000px;
 }
-.dropbtn {
-  background-color: #000080;
-  color: white;
-  padding: 16px;
-  font-size: 16px;
-  border: none;
-}
-
-.dropdown {
-  position: relative;
-  display: inline-block;
-}
-
-.dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: #f1f1f1;
-  min-width: 160px;
-  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-  z-index: 1;
-}
-
-.dropdown-content a {
-  color: black;
-  padding: 20px 20px;
-  text-decoration: none;
-  display: block;
-}
-
-.dropdown-content a:hover {background-color: #ddd;}
-
-.dropdown:hover .dropdown-content {display: block;}
-
-.dropdown:hover .dropbtn {background-color: #3e8e41;}
-
 </style>
+
 <body>
- <header>
-<button onclick="goBack()">Go Back</button>
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">Gaming Blog</a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="newspage.html">News</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
 
-<script>
-function goBack() {
-  window.history.back();
-}
-</script>
-
-	<header>
-<nav>
-		<nav>
-			<ul>
-			  <li><a href="gamingblog.html">Home</a></li>
-    <li><a href="newspage.html">News</a></li>
-    <li><a href="contact.html">Contact</a></li>
-	<li><a href="gallery.html">Gallery</a></li>
-	<li><a href="about.html">About</a></li>
-			</ul>
-		</nav>
-	</header>
 	<main>
 	<div class="galerijaslika">
   <a target="_blank" href="img/news/blizzcon_artwork.jpg">
@@ -121,7 +88,7 @@ function goBack() {
 
 <br>
 		<div class="footer" style="clear:both;">
-			<p> Copyright © Mateo Glibo</p>
+			<p> Copyright &copy; Mateo Glibo</p>
 		</div>
 		
 	</main>
