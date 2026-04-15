@@ -1,0 +1,494 @@
+/* ==========================================================================
+   Gaming Blog - Consolidated Stylesheet
+   ==========================================================================
+
+   Table of Contents:
+   1. Base / Reset
+   2. Typography
+   3. Layout
+   4. Navigation - List-based
+   5. Dropdown Menu
+   6. Links
+   7. Figures & Images
+   8. Video
+   9. News Section
+   10. Gallery Section
+   11. Forms
+   12. Footer
+   13. Page-Specific Overrides
+   14. Responsive / Media Queries
+   ========================================================================== */
+
+/* ==========================================================================
+   1. Base / Reset
+   ========================================================================== */
+
+body, html {
+	font-family: 'Oswald', sans-serif;
+	margin: 0;
+	font-size: 16px;
+}
+
+body {
+	background-image: url("img/background.jpg");
+	background-color: #cccccc;
+	background-size: 3000px 1000px;
+}
+
+/* ==========================================================================
+   2. Typography
+   ========================================================================== */
+
+h1 {
+	margin: 0.5em;
+	font-size: 2em;
+}
+
+h2 {
+	margin: 0.5em;
+	font-size: 1.5em;
+	color: #27318b;
+}
+
+h3 {
+	margin: 10px;
+}
+
+p {
+	font-size: 14px;
+	color: #000000;
+}
+
+.theme-dark p {
+	font-weight: bold;
+	font-style: italic;
+}
+
+.theme-light p {
+	padding: 10px;
+}
+
+mark.red {
+	color: #ff0000;
+	background: none;
+}
+
+mark.blue {
+	color: #0000A0;
+	background: none;
+}
+
+hr {
+	margin: 1em;
+	border: 1px dotted #27318b;
+	clear: both;
+}
+
+/* ==========================================================================
+   3. Layout
+   ========================================================================== */
+
+header {
+	display: block;
+	width: 100%;
+}
+
+.theme-light header {
+	font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+/* ==========================================================================
+   4. Navigation - List-based
+   ========================================================================== */
+
+ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+}
+
+/* Dark theme: nav links hidden (dropdown used instead) */
+
+.theme-dark ul {
+	background-color: #333;
+}
+
+.theme-dark li {
+	display: inline;
+}
+
+.theme-dark li a {
+	display: none;
+	border: none;
+	border-color: #0000FF;
+	color: white;
+	text-align: center;
+	padding: 10px;
+	text-decoration: none;
+}
+
+.theme-dark li a:hover {
+	color: #0000FF;
+	background-color: #000000;
+}
+
+/* Light theme: visible nav bar */
+
+.theme-light ul {
+	background-color: lightblue;
+}
+
+.theme-light li {
+	float: left;
+}
+
+.theme-light li a {
+	display: block;
+	color: black;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+}
+
+.theme-light li a:hover {
+	background-color: white;
+}
+
+/* ==========================================================================
+   5. Dropdown Menu
+   ========================================================================== */
+
+.dropbtn {
+	background-color: #000080;
+	color: white;
+	padding: 16px;
+	font-size: 16px;
+	border: none;
+}
+
+.dropdown {
+	position: relative;
+	display: inline-block;
+}
+
+.dropdown-content {
+	display: none;
+	position: absolute;
+	background-color: #f1f1f1;
+	min-width: 160px;
+	box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+	z-index: 1;
+}
+
+.dropdown-content a {
+	color: black;
+	padding: 20px;
+	text-decoration: none;
+	display: block;
+}
+
+.dropdown-content a:hover {
+	background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+	display: block;
+}
+
+.dropdown:hover .dropbtn {
+	background-color: #3e8e41;
+}
+
+/* ==========================================================================
+   6. Links
+   ========================================================================== */
+
+main a {
+	color: #0000FF;
+	text-decoration: none;
+}
+
+main a:hover {
+	color: #8b3727;
+	text-decoration: underline;
+}
+
+/* ==========================================================================
+   7. Figures & Images
+   ========================================================================== */
+
+figure {
+	padding: 0.5em;
+	margin: 0 1em 0.5em 1em;
+	float: left;
+	width: 35%;
+	border: 1px solid black;
+}
+
+figcaption {
+	font-size: 90%;
+}
+
+img {
+	width: 100%;
+}
+
+#news_gallery figure {
+	padding: 0.5em;
+	margin: 0 1em 0.5em 1em;
+	float: left;
+	width: 10%;
+	border: 1px solid black;
+}
+
+#news_gallery figcaption {
+	font-size: 90%;
+	text-align: center;
+}
+
+#gallery figure {
+	padding: 0.5em;
+	margin: 0 1em 0.5em 1em;
+	float: left;
+	width: 22%;
+	border: 1px solid black;
+}
+
+#gallery figcaption {
+	font-size: 90%;
+	height: 50px;
+	text-align: center;
+}
+
+#galerija_vijesti figure {
+	padding: 0.5em;
+	margin: 0 1em 0.5em 1em;
+	float: left;
+	width: 10%;
+	border: 1px solid black;
+}
+
+#galerija_vijesti figcaption {
+	font-size: 90%;
+	text-align: center;
+}
+
+/* ==========================================================================
+   8. Video
+   ========================================================================== */
+
+video {
+	margin: 0 1em 1em 1em;
+	float: left;
+}
+
+.theme-light video {
+	margin: 0 auto;
+	padding: 25px;
+}
+
+/* ==========================================================================
+   9. News Section
+   ========================================================================== */
+
+.news img {
+	width: 12%;
+	float: left;
+	padding: 0.5em;
+	margin: 0 1em 0.5em 0.5em;
+}
+
+.news h2 {
+	margin: 0.5em 0.7em;
+	font-size: 1.5em;
+	color: #27318b;
+}
+
+.news hr {
+	margin: 1em;
+	border: 1px dotted #27318b;
+	clear: both;
+}
+
+.news time {
+	font-size: 90%;
+	font-style: italic;
+}
+
+.description {
+	font-weight: bold;
+	margin: 0.8em 1em 1.5em 1em;
+}
+
+.vijesti img {
+	width: 30%;
+	float: left;
+	padding: 0.5em;
+	margin: 0 1em 0.5em 0.5em;
+}
+
+/* ==========================================================================
+   10. Gallery Section
+   ========================================================================== */
+
+div.galerijaslika {
+	margin: 5px;
+	border: 1px solid #ccc;
+	float: left;
+	width: 180px;
+	height: 210px;
+	padding: 15px;
+	text-align: center;
+}
+
+div.galerijaslika:hover {
+	border: 1px solid #777;
+}
+
+div.galerijaslika img {
+	width: 100%;
+	height: auto;
+}
+
+/* ==========================================================================
+   11. Forms
+   ========================================================================== */
+
+input[type=text], input[type=email], select, textarea {
+	width: 50%;
+	padding: 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	box-sizing: border-box;
+	margin-top: 6px;
+	margin-bottom: 16px;
+	font-family: 'Oswald', sans-serif;
+	font-size: 95%;
+}
+
+label {
+	display: block;
+}
+
+input[type=submit] {
+	display: block;
+	background-color: lightblue;
+	color: white;
+	padding: 12px 20px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	width: 25%;
+}
+
+/* ==========================================================================
+   12. Footer
+   ========================================================================== */
+
+/* Dark-themed footer (used as element) */
+
+footer {
+	background-color: #333;
+	padding: 0.1em;
+	clear: both;
+}
+
+footer p {
+	color: white;
+	text-align: center;
+	margin: 1em;
+}
+
+footer img {
+	width: 35px;
+}
+
+/* Light-themed footer (used as class) */
+
+.footer {
+	width: 100%;
+	color: black;
+	display: block;
+	font-family: "Comic Sans MS", cursive, sans-serif;
+	text-align: center;
+	background-color: lightblue;
+}
+
+/* ==========================================================================
+   13. Page-Specific Overrides
+   ========================================================================== */
+
+/* Home page (index.html) */
+
+body.page-home {
+	background-size: 100% 100%;
+	background-repeat: repeat-x;
+}
+
+/* Contact page */
+
+body.page-contact {
+	background-image: none;
+	background-color: #ebebe0;
+}
+
+/* Light theme body */
+
+body.theme-light {
+	margin: 0 auto;
+}
+
+/* ==========================================================================
+   14. Responsive / Media Queries
+   ========================================================================== */
+
+@media screen and (max-width: 900px) {
+	figure {
+		width: 90%;
+		margin: 1em;
+	}
+
+	.news img {
+		width: 95%;
+		padding: 0.5em;
+		margin: 0 1em 0.5em 0.5em;
+	}
+
+	.news time {
+		margin: 0 0 0 1em;
+	}
+
+	.vijesti img {
+		width: 95%;
+		padding: 0.5em;
+		margin: 0 1em 0.5em 0.5em;
+	}
+
+	#galerija_vijesti figure {
+		padding: 0.5em;
+		margin: 0 1em 0.5em 1em;
+		float: left;
+		width: 90%;
+		border: 1px solid black;
+	}
+
+	#galerija_vijesti figcaption {
+		font-size: 90%;
+		text-align: center;
+	}
+
+	div.galerijaslika {
+		margin: 5px;
+		border: 1px solid #ccc;
+		float: left;
+		width: 150px;
+		height: 210px;
+	}
+
+	video {
+		margin: 0 auto;
+		width: 80%;
+		padding: 25px;
+	}
+}
